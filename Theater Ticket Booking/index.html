@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Theater Ticket Booking</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+<h1>🎬 Theater Ticket Booking</h1>
+<p class="subtitle">Book your seat and enjoy the show</p>
+</header>
+
+<section class="quote-box">
+<p>"Movies are dreams you watch awake." 🍿</p>
+</section>
+
+<section class="movie-container">
+
+<label for="movie"><b>Select Movie:</b></label>
+
+<select id="movie">
+<option value="200">Avengers - ₹200</option>
+<option value="180">Batman - ₹180</option>
+<option value="150">Spiderman - ₹150</option>
+<option value="220">Interstellar - ₹220</option>
+</select>
+
+</section>
+
+<section class="legend-section">
+
+<ul class="legend">
+<li>
+<span class="seat"></span>
+<small>Available</small>
+</li>
+
+<li>
+<span class="seat selected"></span>
+<small>Selected</small>
+</li>
+
+<li>
+<span class="seat occupied"></span>
+<small>Occupied</small>
+</li>
+</ul>
+
+</section>
+
+<section class="theater">
+
+<div class="container">
+
+<div class="screen"></div>
+
+<div class="row">
+<span class="row-label">A</span>
+<div class="seat"></div>
+<div class="seat"></div>
+<div class="seat occupied"></div>
+<div class="seat"></div>
+<div class="seat"></div>
+<div class="seat"></div>
+<div class="seat"></div>
+<div class="seat occupied"></div>
+</div>
+
+<div class="row">
+<span class="row-label">B</span>
+<div class="seat"></div>
+<div class="seat"></div>
+<div class="seat"></div>
+<div class="seat occupied"></div>
+<div class="seat"></div>
+<div class="seat"></div>
+<div class="seat"></div>
+<div class="seat"></div>
+</div>
+
+<div class="row">
+<span class="row-label">C</span>
+<div class="seat"></div>
+<div class="seat occupied"></div>
+<div class="seat"></div>
+<div class="seat"></div>
+<div class="seat"></div>
+<div class="seat occupied"></div>
+<div class="seat"></div>
+<div class="seat"></div>
+</div>
+
+</div>
+
+</section>
+
+<section class="booking-summary">
+
+<h2>🎟 Booking Summary</h2>
+
+<p>
+You selected 
+<span id="count">0</span> seats
+</p>
+
+<p>
+Total Price: ₹
+<span id="total">0</span>
+</p>
+
+<button class="book-btn">
+Confirm Booking
+</button>
+
+</section>
+
+<footer>
+
+<p>Enjoy your movie experience 🍿</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
